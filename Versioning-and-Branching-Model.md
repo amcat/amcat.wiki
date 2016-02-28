@@ -1,4 +1,4 @@
-# AmCAT development branching model
+# AmCAT version numbers and git branching model
 
 This document describes the branching model / policy for AmCAT development
 
