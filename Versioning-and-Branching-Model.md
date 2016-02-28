@@ -8,7 +8,7 @@ General: `master` is the only long-lived branch. Besides master, we have `featur
 
 Normal development:
 
- - master is tagged with the upcoming release, i.e. `release-3.5dev0`
+ - master is tagged with the upcoming release, i.e. `release-3.5.dev0`
  - In 'normal' times, almost all development happens directly in `master`
  - If desired, complex and uncertain changes can be made in feature branches
 
@@ -22,7 +22,7 @@ Pre-release:
 Release: (i.e., when the first release candidate is ready)
 
  - A release branch is branched off from master (e.g. `release-3.5`), and tagged as release (e.g. `3.5.0`)
- - Master is tagged as development for the upcoming release (e.g. `release-3.6dev0)
+ - Master is tagged as development for the upcoming release (e.g. `release-3.6.dev0)
  - All feature branches can now be merged back into master
  - Bugfixes to release are cherry picked by master as appropriate (or the other way around)
  - If a new release is ready after bugfixes or backported features (the horror!), the release branch head is tagged X.Y.1, etc
