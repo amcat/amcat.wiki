@@ -21,8 +21,8 @@ Pre-release:
 
 Release: (i.e., when the first release candidate is ready)
 
- - A release branch is branched off from master (e.g. `release-3.5`), and tagged as release (e.g. `3.5.0`)
+ - A release branch is branched off from master (e.g. `release-3.5`), and tagged as release (e.g. `3.5`)
  - Master is tagged as development for the upcoming release (e.g. `release-3.6.dev0)
  - All feature branches can now be merged back into master
  - Bugfixes to release are cherry picked by master as appropriate (or the other way around)
- - If a new release is ready after bugfixes or backported features (the horror!), the release branch head is tagged X.Y.1, etc
+ - If a new release is ready after bugfixes or backported features (the horror!), the release branch head is tagged 3.5.1, etc
